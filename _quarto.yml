@@ -9,7 +9,7 @@ project:
 website:
   title: "Yuejiang Liu"
   site-url: "https://yuejiangliu.github.io"
-  description: "Personal academic website of Yuejiang Liu, postdoctoral fellow at Stanford University and incoming assistant professor at the National University of Singapore."
+  description: "Yuejiang Liu is an Assistant Professor of Computer Science at the National University of Singapore, where he leads the LEMA Lab and studies robot learning and embodied intelligence."
   navbar: false
   search: false
   page-footer: "© 2026 Yuejiang Liu · Built with Quarto."

@@ -238,7 +238,6 @@ h3 {
 
 .news-list li > span {
   grid-column: 3;
-  white-space: nowrap;
 }
 
 .news-list time {
@@ -522,7 +521,6 @@ h3 {
   .news-list li > span {
     grid-column: 3;
     grid-row: 1;
-    white-space: normal;
   }
 
   .pub-meta {

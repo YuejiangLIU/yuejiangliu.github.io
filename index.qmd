@@ -1,6 +1,6 @@
 ---
 title: "Yuejiang Liu"
-description: "Personal academic website of Yuejiang Liu, postdoctoral fellow at Stanford University and incoming assistant professor at the National University of Singapore."
+description: "Yuejiang Liu is an Assistant Professor of Computer Science at the National University of Singapore, where he leads the LEMA Lab and studies robot learning and embodied intelligence."
 author: "Yuejiang Liu"
 format:
   html:
@@ -24,10 +24,10 @@ format:
 </div>
 <div class="profile-copy">
 <h1 id="hero-title">Yuejiang Liu</h1>
-<p class="title-lines">Postdoc, Department of Computer Science, Stanford University<br>
-Assistant Professor (Incoming), National University of Singapore<br></p>
+<p class="title-lines">Assistant Professor, Department of Computer Science<br>
+National University of Singapore</p>
 <p class="link-row">
-<a href="mailto:yuejiang.liu@cs.stanford.edu">Email</a>
+<a href="mailto:liuyj@comp.nus.edu.sg">Email</a>
 <span>·</span>
 <a href="https://scholar.google.com/citations?hl=en&amp;user=Xi-B5WIAAAAJ" target="_blank" rel="noopener noreferrer">Scholar</a>
 <span>·</span>
@@ -42,14 +42,17 @@ Assistant Professor (Incoming), National University of Singapore<br></p>
 </div>
 </section>
 
-<section class="section bio" aria-labelledby="bio-title">
-<p>Hi, there! I am currently a postdoctoral fellow at Stanford University, where I am fortunate to be advised by <a href="https://ai.stanford.edu/~cbfinn/" target="_blank" rel="noopener noreferrer">Chelsea Finn</a> and work with <a href="https://yilundu.github.io/" target="_blank" rel="noopener noreferrer">Yilun Du</a>. Previously, I obtained my PhD from EPFL, where I was fortunate to be advised by <a href="https://people.epfl.ch/alexandre.alahi?lang=en/" target="_blank" rel="noopener noreferrer">Alexandre Alahi</a>, and interned with <a href="https://www.francescolocatello.com/" target="_blank" rel="noopener noreferrer">Francesco Locatello</a>, <a href="https://www.oii.ox.ac.uk/people/profiles/chris-russell/" target="_blank" rel="noopener noreferrer">Chris Russell</a>, and <a href="https://is.mpg.de/~bs" target="_blank" rel="noopener noreferrer">Bernhard Schölkopf</a>.</p>
-<p>I will be joining the <a href="https://www.comp.nus.edu.sg/cs/people/liuyj" target="_blank" rel="noopener noreferrer">Department of Computer Science</a> at the <a href="https://www.comp.nus.edu.sg/cs/research/" target="_blank" rel="noopener noreferrer">National University of Singapore (NUS)</a> as an Assistant Professor, supported by the <a href="https://www.nus.edu.sg/careers/nus-programmes" target="_blank" rel="noopener noreferrer">Presidential Young Professorship</a> award. We are actively looking for PhD students and research assistants to join our <a href="https://lema-nus.github.io/" target="_blank" rel="noopener noreferrer">LEMA group</a> starting in 2027. If you are interested in joining us or exploring potential collaborations, we would be happy to hear from you.</p> 
+<section class="section bio" aria-label="Biography">
+<p>I am an Assistant Professor in <a href="https://www.comp.nus.edu.sg/cs/people/liuyj" target="_blank" rel="noopener noreferrer">Computer Science</a> at the <a href="https://www.comp.nus.edu.sg/cs/research/" target="_blank" rel="noopener noreferrer">National University of Singapore (NUS)</a>, where I lead the <a href="https://lema-nus.github.io/" target="_blank" rel="noopener noreferrer">Learning for Embodied Minds and Agents (LEMA) group</a>. We study how robots can learn from limited experience, remember what matters, and adapt to new situations. My research is supported by the NUS <a href="https://www.nus.edu.sg/careers/nus-programmes" target="_blank" rel="noopener noreferrer">Presidential Young Professorship</a> award.</p>
+<p>Before joining NUS, I was a postdoctoral fellow at Stanford University, where I was advised by <a href="https://ai.stanford.edu/~cbfinn/" target="_blank" rel="noopener noreferrer">Chelsea Finn</a> and worked with <a href="https://yilundu.github.io/" target="_blank" rel="noopener noreferrer">Yilun Du</a>. I obtained my PhD from EPFL under the guidance of <a href="https://people.epfl.ch/alexandre.alahi?lang=en/" target="_blank" rel="noopener noreferrer">Alexandre Alahi</a> and interned with <a href="https://www.francescolocatello.com/" target="_blank" rel="noopener noreferrer">Francesco Locatello</a>, <a href="https://www.oii.ox.ac.uk/people/profiles/chris-russell/" target="_blank" rel="noopener noreferrer">Chris Russell</a>, and <a href="https://is.mpg.de/~bs" target="_blank" rel="noopener noreferrer">Bernhard Schölkopf</a>.</p>
+<p>We are actively recruiting PhD students and research assistants for 2027. If you’re interested in joining the lab or collaborating, please <a href="#contact">get in touch</a>.</p>
 </section>
 
 <section class="section news" aria-labelledby="news-title">
 <h2 id="news-title">News &amp; Events</h2>
 <ul class="news-list">
+<li><time datetime="2027-01">Jan 2027</time><span>Invited talk at the Singapore <a href="https://winter-school.soc-horizons.org/#top" target="_blank" rel="noopener noreferrer">Winter School on Embodied AI</a>.</span></li>
+<li><time datetime="2026-12">Dec 2026</time><span>Presented <a href="https://world-action-verifier.github.io/" target="_blank" rel="noopener noreferrer">World Action Verifier</a> &amp; <a href="https://wenxichen2746.github.io/portfolio/missing-pieces/" target="_blank" rel="noopener noreferrer">Rethink Action Chunking</a> at NeurIPS.</span></li>
 <li><time datetime="2026-11">Nov 2026</time><span>Invited talk at the <a href="https://corl2026-memory.github.io/" target="_blank" rel="noopener noreferrer">Robot Memory Workshop</a> at CoRL.</span></li>
 <li><time datetime="2026-10">Oct 2026</time><span>Released <a href="https://memi-robot.github.io/" target="_blank" rel="noopener noreferrer">MEMI</a>, the first to nearly solve RoboMME.</span></li>
 <li><time datetime="2026-09">Sep 2026</time><span>Served as Area Chair at <a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener noreferrer">ICLR</a> &amp; Associate Editor at <a href="https://2027.ieee-icra.org/" target="_blank" rel="noopener noreferrer">ICRA</a>.</span></li>
@@ -148,11 +151,11 @@ Assistant Professor (Incoming), National University of Singapore<br></p>
 <div class="contact-list">
 <div class="contact-item">
 <p class="contact-label">Research</p>
-<p class="contact-detail">For research discussions and academic service, please contact me at yuejiang.liu [at] cs.stanford.edu.</p>
+<p class="contact-detail">For research discussions and academic service, please contact me at liuyj [at] comp.nus.edu.sg.</p>
 </div>
 <div class="contact-item">
 <p class="contact-label">Openings</p>
-<p class="contact-detail">For PhD / RA applications, please review <a href="https://lema-nus.github.io/contact.html" target="_blank" rel="noopener noreferrer">openings in my incoming group</a> and submit the application form. If you do not hear back within one week and believe there is a strong fit, you may follow up at liuyj [at] comp.nus.edu.sg using the subject line “NUS-LEMA Application | [Expected Role] | [Current Affiliation]”.</p>
+<p class="contact-detail">For PhD / RA applications, please review <a href="https://lema-nus.github.io/contact.html" target="_blank" rel="noopener noreferrer">openings at LEMA Lab</a> and submit the application form. If you do not hear back within one week and believe there is a strong fit, you may follow up by email using the subject line “NUS-LEMA Application | [Expected Role] | [Current Affiliation]”.</p>
 </div>
 </div>
 </section>
